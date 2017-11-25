@@ -10,3 +10,5 @@
 * END
 # Debug Commands:
 ### poins = _value_;
+#Functions:
+### drawGameInfo(_line1_, _line2_);
