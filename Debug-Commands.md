@@ -1,4 +1,4 @@
-# Core Commands:
+# State Commands:
 ### setState(GameState.value);
 * MENU
 * SELECTOR
@@ -8,5 +8,5 @@
 * QUESTIONS
 * DEAD
 * END
-# Game Commands:
-### poins = value;
+# Debug Commands:
+### poins = _value_;
