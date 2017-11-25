@@ -10,8 +10,8 @@
 * END
 # Debug Commands:
 ### poins = _value_;
-# Question Function
-## Question:
+# Question Functions:
+### question = value; _(Changes the question)_
 ### q1 = value; _(Changes question line 1)_
 ### q2 = value; _(Changes question line 2)_
 ### q3 = value; _(Changes question line 3)_
